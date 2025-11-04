@@ -1,0 +1,7 @@
+Log file created at: 2025/11/03 22:53:52
+Running on machine: 877d959d2bba
+Binary: Built on Dec 31 1969 16:00:00 -0800 (0)
+Binary: Built at redacted@redacted:.
+Binary: Built with gc go1.26-20251026-RC00 cl/824259424 +54e3adc533 X:fieldtrack,boringcrypto for linux/amd64
+Previous log: <none>
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg

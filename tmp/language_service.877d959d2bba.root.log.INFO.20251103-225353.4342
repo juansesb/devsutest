@@ -1,0 +1,30 @@
+Log file created at: 2025/11/03 22:53:53
+Running on machine: 877d959d2bba
+Binary: Built on Dec 31 1969 16:00:00 -0800 (0)
+Binary: Built at redacted@redacted:.
+Binary: Built with gc go1.26-20251026-RC00 cl/824259424 +54e3adc533 X:fieldtrack,boringcrypto for linux/amd64
+Previous log: <none>
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1103 22:53:53.345437       1 log_spam.go:43] Process id 4342
+I1103 22:53:53.345865       1 log_spam.go:47] Current working directory /datalab/web
+I1103 22:53:53.345877       1 log_spam.go:49] Current timezone is UTC (currently UTC +00:00)
+I1103 22:53:53.345910       1 log_spam.go:50] Built on Dec 31 1969 16:00:00 -0800 (0)
+ at redacted@redacted:.
+ as //research/colab/datalab/language_service:language_service
+ with gc go1.26-20251026-RC00 cl/824259424 +54e3adc533 X:fieldtrack,boringcrypto for linux/amd64
+ from changelist 0 in a unknown client based on redacted
+Build tool: unknown
+Build target: //research/colab/datalab/language_service:language_service
+Build id: unknown
+Build GOEXPERIMENT: unknown
+Built with PGO profile: unknown
+I1103 22:53:53.345914       1 log_spam.go:51] Command line arguments:
+I1103 22:53:53.345918       1 log_spam.go:53]  argv[0]: '/usr/colab/bin/language_service'
+I1103 22:53:53.345922       1 log_spam.go:53]  argv[1]: '--lsp_search_dirs=/datalab/web/pyright/typeshed-fallback/stdlib,/usr/local/lib/python3.10/dist-packages'
+I1103 22:53:53.345925       1 log_spam.go:53]  argv[2]: '--language_services_request_root_url=http://172.28.0.1:8013/'
+I1103 22:53:53.345928       1 log_spam.go:53]  argv[3]: '--language_services_request_timeout=30s'
+I1103 22:53:53.345931       1 log_spam.go:53]  argv[4]: '--'
+I1103 22:53:53.345934       1 log_spam.go:53]  argv[5]: 'node'
+I1103 22:53:53.345936       1 log_spam.go:53]  argv[6]: '/datalab/web/pyright/pyright-langserver.js'
+I1103 22:53:53.345940       1 log_spam.go:53]  argv[7]: '--stdio'
+I1103 22:53:53.345943       1 log_spam.go:53]  argv[8]: '--cancellationReceive=file:16afd9c843f221364d4e28dd3c7bea89bcb62df8fa'

@@ -1,0 +1,43 @@
+Log file created at: 2025/11/03 22:48:20
+Running on machine: 877d959d2bba
+Binary: Built on Dec 31 1969 16:00:00 -0800 (0)
+Binary: Built at redacted@redacted:.
+Binary: Built with gc go1.26-20251026-RC00 cl/824259424 +54e3adc533 X:fieldtrack,boringcrypto for linux/amd64
+Previous log: <none>
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1103 22:48:20.370583       1 log_spam.go:43] Process id 986
+I1103 22:48:20.371173       1 log_spam.go:47] Current working directory /datalab/web
+I1103 22:48:20.371184       1 log_spam.go:49] Current timezone is UTC (currently UTC +00:00)
+I1103 22:48:20.371220       1 log_spam.go:50] Built on Dec 31 1969 16:00:00 -0800 (0)
+ at redacted@redacted:.
+ as //research/colab/datalab/language_service:language_service
+ with gc go1.26-20251026-RC00 cl/824259424 +54e3adc533 X:fieldtrack,boringcrypto for linux/amd64
+ from changelist 0 in a unknown client based on redacted
+Build tool: unknown
+Build target: //research/colab/datalab/language_service:language_service
+Build id: unknown
+Build GOEXPERIMENT: unknown
+Built with PGO profile: unknown
+I1103 22:48:20.371225       1 log_spam.go:51] Command line arguments:
+I1103 22:48:20.371230       1 log_spam.go:53]  argv[0]: '/usr/colab/bin/language_service'
+I1103 22:48:20.371234       1 log_spam.go:53]  argv[1]: '--lsp_search_dirs=/datalab/web/pyright/typeshed-fallback/stdlib,/usr/local/lib/python3.10/dist-packages'
+I1103 22:48:20.371238       1 log_spam.go:53]  argv[2]: '--language_services_request_root_url=http://172.28.0.1:8013/'
+I1103 22:48:20.371241       1 log_spam.go:53]  argv[3]: '--language_services_request_timeout=30s'
+I1103 22:48:20.371244       1 log_spam.go:53]  argv[4]: '--'
+I1103 22:48:20.371247       1 log_spam.go:53]  argv[5]: 'node'
+I1103 22:48:20.371249       1 log_spam.go:53]  argv[6]: '/datalab/web/pyright/pyright-langserver.js'
+I1103 22:48:20.371252       1 log_spam.go:53]  argv[7]: '--stdio'
+I1103 22:48:20.371259       1 log_spam.go:53]  argv[8]: '--cancellationReceive=file:d992454bc8f1fdc4dec25365f57548e6858565f720'
+I1103 22:49:02.528825      15 ls.go:1241] cancel was requested for: 3, needs to be canceled: false
+I1103 22:49:16.895020      15 ls.go:1241] cancel was requested for: 7, needs to be canceled: false
+I1103 22:50:17.078089      15 ls.go:1241] cancel was requested for: 11, needs to be canceled: false
+I1103 22:51:13.574724      15 ls.go:1241] cancel was requested for: 15, needs to be canceled: false
+I1103 22:51:21.746970      15 ls.go:1241] cancel was requested for: 20, needs to be canceled: false
+I1103 22:51:22.801684      15 ls.go:1241] cancel was requested for: 22, needs to be canceled: false
+I1103 22:51:39.046582      15 ls.go:1241] cancel was requested for: 29, needs to be canceled: false
+I1103 22:53:15.560483      15 ls.go:1241] cancel was requested for: 52, needs to be canceled: false
+I1103 22:53:16.364910      15 ls.go:1241] cancel was requested for: 54, needs to be canceled: false
+I1103 22:53:25.493833      15 ls.go:1241] cancel was requested for: 56, needs to be canceled: false
+I1103 22:53:27.291962      15 ls.go:1241] cancel was requested for: 59, needs to be canceled: false
+I1103 22:53:36.906122      15 ls.go:1241] cancel was requested for: 61, needs to be canceled: false
+I1103 22:53:41.987652      15 ls.go:1241] cancel was requested for: 64, needs to be canceled: false

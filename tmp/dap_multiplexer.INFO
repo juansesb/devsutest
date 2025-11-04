@@ -1,0 +1,23 @@
+Log file created at: 2025/11/03 22:44:42
+Running on machine: 877d959d2bba
+Binary: Built on Dec 31 1969 16:00:00 -0800 (0)
+Binary: Built at redacted@redacted:.
+Binary: Built with gc go1.26-20251026-RC00 cl/824259424 +54e3adc533 X:fieldtrack,boringcrypto for linux/amd64
+Previous log: <none>
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1103 22:44:42.120619       1 log_spam.go:43] Process id 87
+I1103 22:44:42.123488       1 log_spam.go:47] Current working directory /
+I1103 22:44:42.123502       1 log_spam.go:49] Current timezone is UTC (currently UTC +00:00)
+I1103 22:44:42.123546       1 log_spam.go:50] Built on Dec 31 1969 16:00:00 -0800 (0)
+ at redacted@redacted:.
+ as //research/colab/dap_multiplexer:dap_multiplexer
+ with gc go1.26-20251026-RC00 cl/824259424 +54e3adc533 X:fieldtrack,boringcrypto for linux/amd64
+ from changelist 0 in a unknown client based on redacted
+Build tool: unknown
+Build target: //research/colab/dap_multiplexer:dap_multiplexer
+Build id: unknown
+Build GOEXPERIMENT: unknown
+Built with PGO profile: unknown
+I1103 22:44:42.126026       1 log_spam.go:51] Command line arguments:
+I1103 22:44:42.126039       1 log_spam.go:53]  argv[0]: '/usr/local/bin/dap_multiplexer'
+I1103 22:44:42.126045       1 log_spam.go:53]  argv[1]: '--domain_socket_path=/tmp/debugger_227llj5h14'
